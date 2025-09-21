@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+   <id>ip5_extra_addons</id>
+   <version>1.5</version>
+   <priority>700</priority>
+   <position>0</position>
+   <status>active</status>
+   <auto_install>MULTIVENDOR,ULTIMATE</auto_install>
+   <supplier>IP5 Agency</supplier>
+    <supplier_link>https://ip5.agency</supplier_link>
+    <authors>
+        <author>
+            <name>IP5 Agency</name>
+            <email>mail@ip5.agency</email>
+            <url>https://ip5.agency</url>
+            <phone>+7(978) 559-15-55</phone>
+        </author>
+    </authors>
+    <compatibility>
+        <core_version>
+            <min>4.3.5</min>
+        </core_version>   
+    </compatibility>
+</addon>

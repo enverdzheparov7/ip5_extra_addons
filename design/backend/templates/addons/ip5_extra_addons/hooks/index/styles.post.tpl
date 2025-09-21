@@ -1,0 +1,1 @@
+{style src="addons/ip5_extra_addons/styles.less"}
